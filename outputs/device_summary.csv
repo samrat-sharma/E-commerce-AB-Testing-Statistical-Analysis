@@ -1,0 +1,5 @@
+variant,device,users,conversions,rate
+control,desktop,4613,463,0.10036852373726425
+control,mobile,10406,1028,0.09878916009994235
+treatment,desktop,4563,541,0.1185623493315801
+treatment,mobile,10418,1148,0.11019389518141678
